@@ -7,7 +7,7 @@ Edit Markdown in local Jupyter notebooks in PyCharm. Paste an image to get a sug
 **Version 0.1.1** 
 ## Features
 
-- **Paste and manage images.** Paste an image from the clipboard or a single PNG, JPEG, or BMP file. The plugin suggests a save folder based on the notebook’s location in the project. Confirm or change the folder and display size in the dialog. The plugin saves a numbered PNG at the original resolution and automatically inserts a relative image reference into the Markdown cell.
+- **Paste and manage images.** In a Markdown cell, press `Ctrl+V` on Windows (`⌘V` on macOS) to paste an image from the clipboard or a single PNG, JPEG, or BMP file. The plugin suggests a save folder based on the notebook’s location in the project. Confirm or change the folder and display size in the dialog. The plugin saves a numbered PNG at the original resolution and automatically inserts a relative image reference into the Markdown cell.
 
   ![Save Notebook Image dialog showing the folder, filename, and display size](assets/image-paste.png)
 
@@ -19,7 +19,7 @@ Edit Markdown in local Jupyter notebooks in PyCharm. Paste an image to get a sug
 
   ![HTML color markup inserted into the Markdown cell](assets/text-color-markup.png)
 
-- **Insert visible blank lines** by tapping `Alt` twice on an empty Markdown line and choosing **Insert Blank Lines…**.
+- **Insert visible blank lines.** On an empty Markdown line, quickly press and release `Alt` twice on Windows (tap left `Option ⌥` twice on macOS), then choose **Insert Blank Lines…**.
 
   ![Markdown insertion menu opened by tapping Alt twice](assets/insert-menu.png)
 

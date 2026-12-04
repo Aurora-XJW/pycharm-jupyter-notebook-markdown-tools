@@ -8,7 +8,7 @@
 
 ## 功能
 
-- **粘贴并管理图片。** 支持粘贴剪贴板图片或单个 PNG、JPEG、BMP 文件。插件根据 Notebook 的项目路径推荐图片保存目录，你可以在弹窗中确认或调整路径和展示尺寸。图片会按顺序编号保存为 PNG，并自动在 Markdown 单元中插入使用相对路径的图片引用代码。保存的图片保留原始分辨率。
+- **粘贴并管理图片。** 在 Markdown 单元中，Windows 上按 `Ctrl+V`（macOS 上按 `⌘V`）粘贴剪贴板图片或单个 PNG、JPEG、BMP 文件。插件根据 Notebook 的项目路径推荐图片保存目录，你可以在弹窗中确认或调整路径和展示尺寸。图片会按顺序编号保存为 PNG，并自动在 Markdown 单元中插入使用相对路径的图片引用代码。保存的图片保留原始分辨率。
 
   ![保存图片窗口中的项目目录、文件名和展示尺寸](assets/image-paste.png)
 
@@ -20,7 +20,7 @@
 
   ![插入 Markdown 单元的 HTML 颜色标记](assets/text-color-markup.png)
 
-- **插入预览可见的空行。** 在空白 Markdown 行快速按下并松开 `Alt` 两次，再选择 **Insert Blank Lines…**。
+- **插入预览可见的空行。** 在空白 Markdown 行，Windows 上快速按下并松开 `Alt` 两次（macOS 上用左侧 `Option（⌥）` 做同样的操作），再选择 **Insert Blank Lines…**。
 
   ![双击 Alt 打开的 Markdown 插入菜单](assets/insert-menu.png)
 
